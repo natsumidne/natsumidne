@@ -1,5 +1,3 @@
-natsumidne
-
 # Hola, soy Natsumi Danae 👋
 
 **Software Development | IT Support | Technology**
